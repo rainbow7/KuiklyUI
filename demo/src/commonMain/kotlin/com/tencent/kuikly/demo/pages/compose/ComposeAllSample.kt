@@ -158,6 +158,7 @@ internal class ComposeAllSample : ComposeContainer() {
             DemoItem("MaterialDemo", "material3组件示例", "material_demo"),
             DemoItem("Dialog弹出菜单PopMenu", "基于Dialog实现的弹出菜单PopMenu示例", "PopMenuDialogDemo"),
             DemoItem("AnchoredDraggableDemo", "AnchoredDraggable使用案例", "AnchoredDraggableDemo"),
+            DemoItem("SwipeAxisLockDemo", "竖向列表里的横向 anchoredDraggable 方向锁", "SwipeAxisLockDemo"),
             DemoItem("ScaffoldDemo", "Scaffold使用案例", "ScaffoldDemo"),
             DemoItem("NavigationBarDemo", "Material3 NavigationBar底部导航栏", "NavigationBarDemo"),
             DemoItem("NavHostDemo", "跨平台NavHost导航组件(含Test/NewAPI子Demo)", "NavHostDemo"),
